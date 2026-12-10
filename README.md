@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # 创作工具星图 · Creative Tools Atlas
 
 > 一份离线可读的 GitHub 创作工具调研星图、一条实操航线，以及一个能真正调用本机软件的内容工坊。
